@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root {
+  --max-width: 960px;
+  --page-width: 1200px;
+}
+
+* {
+  font-family: "Playfair Display", serif;
+}
+
+header {
+    background-color: var(--background-dark);
+    box-shadow: 0px 1px 20px 1px var(--text-color);
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+body {
+    background-color: var(--background-primary);
+    color: var(--text-color-dark);
+}
+
+main {
+   padding: 1rem; 
+}
+
+h1, h2, h3 {
+    text-align: center;
+    color: var(--text-color);
+}
+
+.header {
+    border: solid;
+    border-radius: 5px;
+    border-color: var(--background-dark);
+    padding: 10px;
+    margin: 10px;
+    box-shadow: 0px 1px 20px 1px var(--text-color);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+}
+
+.card, .box {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: solid;
+    border-radius: 5px;
+    border-color: var(--background-dark);
+    padding: 40px;
+    margin: 40px;
+    box-shadow: 0px 1px 20px 1px var(--text-color);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border: solid;
+    border-color: var(--background-dark);
+}
+
+button {
+    color: var(--text-color);
+    font-size: large;
+    font-weight: bold;
+    background-color: var(--background-primary);
+    padding: 0.5rem;
+    margin: 0.5rem;
+    border-color: var(--text-color-dark);
+    box-shadow: 0px 1px 20px 1px var(--text-color);
+}
+
+button:hover {
+    background-color: var(--background-dark);
+}
+
+p {
+    text-align: center;
+}
+
+#course-selection {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobile: 1 column */
+    gap: 20px;
+}
+
+@media (min-width: 768px) {
+    #course-selection {
+        grid-template-columns: 1fr 1fr; /* Tablet: 2 columns */
+    }
+}
+
+@media (min-width: 1024px) {
+    #course-selection {
+        grid-template-columns: 1fr 1fr 1fr; /* Desktop: 3 columns */
+    }
+}

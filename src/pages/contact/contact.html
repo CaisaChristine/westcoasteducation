@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script
+      src="https://kit.fontawesome.com/55174c58a9.js"
+      crossorigin="anonymous">
+    </script>
+    <script type="module" src="../../../dist/pages/contact/contact.js" defer></script>
+    <link rel="stylesheet" href="contact.css" />
+    <title>Westcoast Education | Kontakt</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class menu>
+                <ul>
+                    <li class="logo">
+                        <a href="../../index.html"><span><i class="fa-solid fa-user-graduate"></i></span></a><span>Westcoast Education</span>
+                    </li>
+                    <li class="toggle">
+                        <input class="menu-btn" type="checkbox" id="menu-btn" />
+                        <label class="menu-icon" for="menu-btn">
+                            <span class="nav-icon"></span>
+                        </label>
+                    </li>
+                    <li class="menu-item">
+                        <a href="/src/pages/selection/selection.html">Våra kurser</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="/src/pages/about/about.html">Om oss</a>
+                    </li>
+                    <li class="menu-item">
+                        <a href="/src/pages/contact/contact.html">Kontakt</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <h1>Kontakta oss</h1>
+        <div class="box">
+        <form>
+            <label for ="name">Namn*</label>
+            <input required type="text" name="name" id="name">
+            <label for="phone">Telefonnummer</label>
+            <input type="text" name="phone" id="phone">
+            <label for="email">Email*</label>
+            <input required type="input" name="email" id="email">
+            <label for="message">Meddelande*</label>
+            <textarea required name="message" id="message" cols="30" rows="10"></textarea><br>
+            <button type="submit">Skicka</button>
+        </form>
+        </div>
+    </main>
+    
+    <footer>@Copyright 2026</footer>
+</body>
+</html>
